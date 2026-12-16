@@ -27,4 +27,7 @@ COPY frontend /app/frontend
 COPY content /app/content
 EXPOSE 4100
 # Migraties + seed (admin-account) zijn idempotent en draaien bij elke start — zelfde patroon als ACCRD.
-CMD ["sh", "-c", "npx prisma migrate deploy && node dist/seed.js && node dist/index.js"]
+# Daarna de artikelimport (keuze van Job, december 2026): nieuwe artikelen uit content/artikelen/
+# komen zo na elke uitrol vanzelf als CONCEPT klaar. Hij publiceert nooit, verstuurt geen
+# nieuwsbrief en slaat bestaande artikelen over. Mislukt de import, dan start de site gewoon.
+CMD ["sh", "-c", "npx prisma migrate deploy && node dist/seed.js && (node dist/importeerArtikelen.js || echo 'Artikelimport mislukt; de site start toch.') && node dist/index.js"]

@@ -59,8 +59,13 @@ Artikelen kunnen ook als Markdown-bestand met frontmatter in `content/artikelen/
 
 ```bash
 npm run artikelen:importeren            # lokaal (in backend/)
-node dist/importeerArtikelen.js         # op Render, via de Shell
+node dist/importeerArtikelen.js         # op Render, via de Shell (hoeft niet meer, zie hieronder)
 ```
+
+**Op Render gaat dit vanzelf:** sinds december 2026 draait de import bij elke start van de
+webservice (zie de `CMD` in `backend/Dockerfile`). Na het samenvoegen naar `main` en de uitrol
+staan nieuwe artikelen dus als concept klaar; alleen publiceren in het adminpanel blijft over.
+Mislukt de import, dan start de site gewoon en staat de fout in de log van Render.
 
 - Nieuwe slug → aangemaakt als **concept**. Met `cover: afbeeldingen/naam.jpg` in de frontmatter
   (pad naast het artikel, JPG/PNG/WebP, max. 2 MB) krijgt het die afbeelding meteen mee.
