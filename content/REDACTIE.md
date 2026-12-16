@@ -99,6 +99,7 @@ jou?" en "Morgen al beginnen?".
   bedrijven. SVG-bron én JPG naast de artikelen in `afbeeldingen/`.
 - Controle: `npm test` (ook met `TEST_DATABASE_URL`), lokaal importeren, artikelen bekijken op
   desktop en mobiel, Pro-afscherming en nieuwsbriefsegmenten nalopen.
-- Daarna een branch `content/zorgtech-week-NN`, pull request en samenvoegen naar `main`, zodat
-  Job alleen nog het importscript op Render hoeft te draaien (`node dist/importeerArtikelen.js`)
-  en in het adminpanel kan publiceren (*Alle concepten selecteren → Publiceer nu*).
+- Daarna een branch `content/zorgtech-week-NN`, pull request en samenvoegen naar `main`. De
+  uitrol op Render importeert de nieuwe artikelen vanzelf als concept (sinds december 2026, zie
+  `backend/Dockerfile`). Job hoeft alleen nog in het adminpanel te publiceren (*Alle concepten
+  selecteren → Publiceer nu*).
