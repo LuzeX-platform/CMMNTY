@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+  <filter id="licht" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="95"/></filter>
+  <linearGradient id="glas" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.66"/>
+    <stop offset="0.46" stop-color="#fff" stop-opacity="0.32"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0.48"/>
+  </linearGradient>
+  <linearGradient id="glasdun" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0.28"/>
+  </linearGradient>
+  <filter id="schaduw" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="0" dy="26" stdDeviation="26" flood-color="#1d1d1f" flood-opacity="0.20"/></filter>
+  <filter id="schaduwklein" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1d1d1f" flood-opacity="0.14"/></filter>
+  <marker id="pijl" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3b2e24" fill-opacity="0.45"/></marker>
+</defs>
+<rect width="1600" height="900" fill="#cfc6bc"/>
+<g filter="url(#licht)"><circle cx="1350" cy="110" r="340" fill="#c98a63" opacity="0.55"/><circle cx="170" cy="770" r="300" fill="#8d9472" opacity="0.42"/><circle cx="250" cy="150" r="250" fill="#e8dccc" opacity="0.7"/><circle cx="1460" cy="870" r="330" fill="#3b2e24" opacity="0.26"/></g>
+<rect x="110" y="200" width="430" height="500" rx="32" fill="url(#glas)" stroke="#fff" stroke-opacity="0.65" stroke-width="2" filter="url(#schaduw)" /><path d="M142 201.5 H508" stroke="#fff" stroke-opacity="0.95" stroke-width="2" stroke-linecap="round"/>
+<rect x="190" y="250" width="270" height="380" rx="18" fill="#f5efe7" stroke="#3b2e24" stroke-opacity="0.2" stroke-width="3"/>
+<rect x="220" y="300" width="190" height="14" rx="7.0" fill="#1d1d1f" fill-opacity="0.15"/>
+<rect x="220" y="340" width="220" height="14" rx="7.0" fill="#1d1d1f" fill-opacity="0.15"/>
+<rect x="220" y="380" width="160" height="14" rx="7.0" fill="#1d1d1f" fill-opacity="0.15"/>
+<rect x="220" y="420" width="210" height="14" rx="7.0" fill="#1d1d1f" fill-opacity="0.15"/>
+<rect x="220" y="460" width="140" height="14" rx="7.0" fill="#1d1d1f" fill-opacity="0.15"/>
+<rect x="220" y="500" width="200" height="14" rx="7.0" fill="#1d1d1f" fill-opacity="0.15"/>
+<circle cx="400" cy="570" r="38" fill="none" stroke="#c98a63" stroke-opacity="0.75" stroke-width="7"/>
+<circle cx="400" cy="570" r="22" fill="#c98a63" fill-opacity="0.35"/>
+<circle cx="420" cy="380" r="86" fill="#fff" fill-opacity="0.35" stroke="#3b2e24" stroke-opacity="0.65" stroke-width="12"/>
+<path d="M482 442 L560 520" stroke="#3b2e24" stroke-opacity="0.65" stroke-width="22" stroke-linecap="round"/>
+<circle cx="420" cy="380" r="39.0" fill="#c98a63" fill-opacity="0.16"/><path d="M404.4 364.4 L435.6 395.6 M435.6 364.4 L404.4 395.6" stroke="#c98a63" stroke-width="8.32" stroke-linecap="round"/>
+<path d="M610 450 C 640 450, 660 450, 680 450" fill="none" stroke="#3b2e24" stroke-opacity="0.4" stroke-width="4" stroke-dasharray="2 11" stroke-linecap="round" marker-end="url(#pijl)"/>
+<rect x="700" y="210" width="380" height="480" rx="32" fill="url(#glas)" stroke="#fff" stroke-opacity="0.65" stroke-width="2" filter="url(#schaduw)" /><path d="M732 211.5 H1048" stroke="#fff" stroke-opacity="0.95" stroke-width="2" stroke-linecap="round"/>
+<path d="M760 360.0 L890.0 290 L1020.0 360.0 Z" fill="#3b2e24" fill-opacity="0.6"/><rect x="770.0" y="368.0" width="240.0" height="18.0" rx="4" fill="#3b2e24" fill-opacity="0.45"/><rect x="778.0" y="392.0" width="24.0" height="150.0" rx="6" fill="#f5efe7" stroke="#3b2e24" stroke-opacity="0.25" stroke-width="2"/><rect x="828.0" y="392.0" width="24.0" height="150.0" rx="6" fill="#f5efe7" stroke="#3b2e24" stroke-opacity="0.25" stroke-width="2"/><rect x="878.0" y="392.0" width="24.0" height="150.0" rx="6" fill="#f5efe7" stroke="#3b2e24" stroke-opacity="0.25" stroke-width="2"/><rect x="928.0" y="392.0" width="24.0" height="150.0" rx="6" fill="#f5efe7" stroke="#3b2e24" stroke-opacity="0.25" stroke-width="2"/><rect x="978.0" y="392.0" width="24.0" height="150.0" rx="6" fill="#f5efe7" stroke="#3b2e24" stroke-opacity="0.25" stroke-width="2"/><rect x="760" y="546.0" width="260.0" height="22.0" rx="5" fill="#3b2e24" fill-opacity="0.45"/>
+<path d="M1100 450 C 1130 450, 1150 450, 1170 450" fill="none" stroke="#3b2e24" stroke-opacity="0.4" stroke-width="4" stroke-dasharray="2 11" stroke-linecap="round" marker-end="url(#pijl)"/>
+<rect x="1190" y="210" width="300" height="480" rx="32" fill="url(#glas)" stroke="#fff" stroke-opacity="0.65" stroke-width="2" filter="url(#schaduw)" /><path d="M1222 211.5 H1458" stroke="#fff" stroke-opacity="0.95" stroke-width="2" stroke-linecap="round"/>
+<g transform="rotate(-35 1290 420)"><rect x="1220" y="385" width="140" height="70" rx="35" fill="none" stroke="#8d9472" stroke-width="16"/></g>
+<g transform="rotate(-35 1400 520)"><rect x="1330" y="485" width="140" height="70" rx="35" fill="none" stroke="#3b2e24" stroke-opacity="0.55" stroke-width="16"/></g>
+<path d="M1323 460 l-13 -6" stroke="#c98a63" stroke-width="6" stroke-linecap="round"/>
+<path d="M1345 446 l0 -14" stroke="#c98a63" stroke-width="6" stroke-linecap="round"/>
+<path d="M1367 460 l13 -6" stroke="#c98a63" stroke-width="6" stroke-linecap="round"/>
+</svg>
